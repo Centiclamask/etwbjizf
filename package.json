@@ -1,0 +1,31 @@
+{
+  "name": "kosmobalagan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "КОСМОБАЛАГАН — онлайн 3D party-игра: 14 мини-игр, мутаторы, ведущий-робот, боты",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false src/server/main.ts",
+    "build": "vite build",
+    "start": "NODE_ENV=production tsx src/server/main.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "sim": "tsx src/server/sim.ts",
+    "netsim": "tsx src/server/netsim.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "sirv": "^3.0.2",
+    "three": "^0.186.1",
+    "ws": "^8.21.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.2",
+    "@types/three": "^0.186.0",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.1"
+  }
+}

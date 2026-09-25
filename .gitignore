@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+tools/**/.venv/
+tools/**/models/
+tools/**/cache/
+tools/**/tmp/
+tools/**/work/
