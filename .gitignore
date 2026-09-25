@@ -10,3 +10,5 @@ tools/**/models/
 tools/**/cache/
 tools/**/tmp/
 tools/**/work/
+.hoplite/artifacts/
+.hoplite/runtime/
